@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "PaneSnap \u2014 Split-Screen & Viewport Resizer",
+  "version": "1.0.0",
+  "description": "Snap tabs into pixel-perfect 50/50, 70/30, or mobile/tablet layouts on any monitor and merge back in 1 click.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "system.display"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "PaneSnap"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
