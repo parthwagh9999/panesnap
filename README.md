@@ -6,6 +6,16 @@
 
 ![PaneSnap Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Window Split & Viewport Panel | 2. Snap Split Layouts |
+| :---: | :---: |
+| ![1. Window Split & Viewport Panel](docs/01-overview.png)<br>_Choose 50/50, 70/30, 30/70 layouts, Side-by-Side Pair, and dev viewports._ | ![2. Snap Split Layouts](docs/02-action.png)<br>_Instantly tiles windows cleanly across monitor work-area bounds._ |
+
+| 3. Exact Viewport Presets | 4. Restore Previous Bounds |
+| :---: | :---: |
+| ![3. Exact Viewport Presets](docs/03-controls.png)<br>_Resize window immediately to Mobile (390×844), Tablet, or Laptop dimensions._ | ![4. Restore Previous Bounds](docs/04-result.png)<br>_One-click Restore returns window position and size cleanly._ |
+
 ## Overview
 Snap tabs into pixel-perfect 50/50, 70/30, or mobile/tablet layouts on any monitor and merge back in 1 click. Built using `Toolbar Action Popup, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -50,6 +60,10 @@ background.js
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
